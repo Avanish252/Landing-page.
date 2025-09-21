@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Avanish Choudhary — Portfolio</title>
+  <meta name="description" content="Avanish Choudhary — Mechanical Engineer. Portfolio and contact landing page." />
+  <style>
+    :root{
+      --accent: #06b6d4;
+      --bg-overlay: rgba(5,5,10,0.55);
+      --glass: rgba(255,255,255,0.06);
+      --card: rgba(255,255,255,0.04);
+      --max-width: 1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0}
+    body{
+      color:#e6eef6;
+      background:#0b1020;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:40px 24px;
+      background-image: url('background.jpg');
+      background-size:cover;
+      background-position:center;
+      position:relative;
+    }
+    .hero::before{
+      content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(2,6,23,0.55) 0%, rgba(2,6,23,0.65) 60%);
+    }
+    .container{position:relative;z-index:2;max-width:var(--max-width);width:100%;margin:0 auto}
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      border-radius:16px;padding:28px;display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:center;backdrop-filter: blur(6px);
+      box-shadow: 0 6px 30px rgba(2,6,23,0.6);
+    }
+
+    .intro h1{font-size:clamp(28px,4vw,44px);margin:0 0 8px 0;line-height:1.02}
+    .intro p.lead{margin:0 0 18px 0;color: #cfe9f2;opacity:0.95}
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:#042028}
+    .btn-ghost{border:1px solid rgba(255,255,255,0.08);color:inherit;background:transparent}
+
+    .profile{padding:18px;border-radius:12px;background:var(--card);text-align:center}
+    .profile img{width:120px;height:120px;border-radius:50%;object-fit:cover;margin-bottom:12px}
+    .profile .name{font-size:20px;font-weight:700;margin-bottom:6px}
+    .profile .role{font-size:13px;color:#a9c4cf;margin-bottom:10px}
+    .meta{display:flex;flex-direction:column;gap:8px;font-size:14px;align-items:flex-start}
+    .meta a{color:inherit;text-decoration:none;border-bottom:1px dashed rgba(255,255,255,0.03);padding-bottom:4px}
+
+    .sections{max-width:var(--max-width);margin:40px auto;padding:0 24px;display:grid;grid-template-columns:1fr 360px;gap:24px}
+    .panel{background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{padding:8px 10px;border-radius:10px;background:var(--glass);font-weight:600}
+
+    footer{max-width:var(--max-width);margin:40px auto;padding:18px 24px;color:#9fb0b8}
+
+    @media (max-width:880px){
+      .card{grid-template-columns:1fr;}
+      .sections{grid-template-columns:1fr}
+    }
+
+    .muted{color:#a7c0c8;font-size:14px}
+    .divider{height:1px;background:linear-gradient(90deg, transparent, rgba(255,255,255,0.03), transparent);margin:12px 0}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="card" role="banner">
+        <div class="intro">
+          <h1>Hi, I’m <span style="color:var(--accent)">Avanish Choudhary</span></h1>
+          <p class="lead">Mechanical Engineer • Problem solver • CAD & 2D design enthusiast. I build practical solutions and prototypes focused on daily-life improvements and industrial design.</p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#contact">Contact Me</a>
+          </div>
+
+          <div style="margin-top:18px" class="muted">Based in India • Open to freelance & full-time opportunities</div>
+        </div>
+
+        <aside class="profile" aria-label="contact profile">
+          <img src="C:\Users\cavan\OneDrive\Pictures\Saved Pictures\image.jpg" alt="Avanish Choudhary" />
+          <div class="name">Avanish Choudhary</div>
+          <div class="role">Mechanical Engineer</div>
+          <div class="meta">
+            <div><strong>Phone:</strong> <a href="tel:+919170391838">+91 9170391838</a></div>
+            <div><strong>Email:</strong> <a href="mailto:cavanish169@gmail.com">cavanish169@gmail.com</a></div>
+            <div><strong>Branch:</strong> Mechanical Engineering</div>
+            <div><strong>Location:</strong> India</div>
+            <div><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/avanish-choudhary-67b818315?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">View Profile</a></div>
+          </div>
+
+          <div class="divider"></div>
+          <div class="muted">Quick links</div>
+          <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-ghost" href="#about">About</a>
+            
+          </div>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="sections">
+      <div>
+        <div id="about" class="panel">
+          <h3>About</h3>
+          <p class="muted">I focus on turning concepts into working designs — from 2D CAD drawings to prototype assembly. I enjoy solving everyday problems with elegant mechanical solutions and have a working knowledge of AutoCAD basic concepts like arrays and 2D drafting.</p>
+        </div>
+
+        <div id="contact" class="panel" style="margin-top:16px">
+          <h3>Contact</h3>
+          <p class="muted">Want to work together? Send a quick message or use the contact details at the top.</p>
+
+
+
+          <form action="mailto:cavanish169@gmail.com" method="post" enctype="text/plain" style="display:grid;gap:10px;margin-top:10px">
+            <input name="name" placeholder="Your name" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+            <input name="email" placeholder="Your email" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+            <textarea name="message" rows="4" placeholder="Message" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+            <button type="submit" class="btn btn-primary">Send</button>
+          </form>
+        </div>
+      </div>
+
+      <aside>
+        <div class="panel">
+          <h4 id="skills">Skills</h4>
+          <div class="skills" style="margin-top:10px">
+            <div class="chip">AutoCAD (2D)</div>
+            <div class="chip">2D Drafting</div>
+            <div class="chip">Mechanical Design</div>
+            <div class="chip">Rapid Prototyping</div>
+            <div class="chip">Problem Solving</div>
+          </div>
+
+          <div style="margin-top:14px" class="divider"></div>
+          <h4>Availability</h4>
+          <p class="muted">Open to freelance projects and internships. Willing to collaborate remotely.</p>
+        </div>
+
+        <div class="panel" style="margin-top:12px">
+          <h4>Social</h4>
+          <p class="muted">Connect with me here:</p>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/avanish-choudhary-67b818315?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/_avaniish._?utm_source=qr&igsh=MTZzeDR3aG1nc3Yyaw==">instagram</a>
+            <a class="btn btn-ghost" href="https://github.com/Avanish252">GitHub</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div style="max-width:var(--max-width);margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 24px;flex-wrap:wrap">
+      <div>© <strong>Avanish Choudhary</strong> — Built with ❤️</div>
+      <div class="muted">Contact: <a href="mailto:cavanish169@gmail.com">cavanish169@gmail.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
+
+
